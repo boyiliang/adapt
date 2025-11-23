@@ -1,0 +1,24 @@
+# 忽略模型权重
+models/
+*.bin
+*.safetensors
+*.h5
+*.msgpack
+*.ckpt
+
+# 忽略数据集和缓存
+data/
+processed_data/
+raw_data/
+cache/
+__pycache__/
+*.pyc
+
+# 忽略输出结果和日志
+outputs/
+predictions/
+*.log
+*.tar.gz
+
+# 忽略虚拟环境 (如果有)
+venv/
